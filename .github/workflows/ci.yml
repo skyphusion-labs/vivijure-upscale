@@ -11,6 +11,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  merge_group:
+    types: [checks_requested]
 
 # Least-privilege CI token: lint + compile only; never writes the repo, pushes an image, or needs a secret.
 permissions:
