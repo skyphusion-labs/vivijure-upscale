@@ -16,8 +16,8 @@ spandrel==0.4.2
 pillow==13.0.0
 numpy==2.5.5
 requests==2.34.2
-runpod==2.4.1
-boto3==1.44.21
-botocore==1.44.21
-s3transfer==0.19.3
-urllib3==2.8.0
+runpod==2.5.0
+boto3==1.45.1
+botocore==1.45.1
+s3transfer==0.19.4
+urllib3==2.8.1
